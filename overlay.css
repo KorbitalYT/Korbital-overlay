@@ -1,0 +1,65 @@
+/* === KORBITAL CLEAN NEON OVERLAY === */
+
+body {
+  background: transparent !important;
+}
+
+/* Resize controller */
+.controller {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 20px #00ccff);
+}
+
+/* Darken base controller */
+.controller svg {
+  filter: brightness(0.6) contrast(1.3);
+}
+
+/* Make all buttons dark base */
+.button-A,
+.button-B,
+.button-X,
+.button-Y {
+  fill: #111827 !important;
+  stroke: #00ccff !important;
+  stroke-width: 3px;
+  transition: 0.1s ease;
+}
+
+/* Glow when pressed */
+.button-A.pressed,
+.button-B.pressed,
+.button-X.pressed,
+.button-Y.pressed {
+  fill: #00ccff !important;
+  filter: drop-shadow(0 0 15px #00ccff);
+}
+
+/* Triggers */
+.trigger.pressed {
+  fill: #00ccff !important;
+  filter: drop-shadow(0 0 15px #00ccff);
+}
+
+/* Bumpers */
+.bumper.pressed {
+  fill: #00ccff !important;
+  filter: drop-shadow(0 0 15px #00ccff);
+}
+
+/* Thumbsticks */
+.stick,
+.stick-outline {
+  stroke: #00ccff !important;
+}
+
+.stick.pressed {
+  fill: #00ccff !important;
+  filter: drop-shadow(0 0 10px #00ccff);
+}
+
+/* Dpad */
+.dpad.pressed {
+  fill: #00ccff !important;
+  filter: drop-shadow(0 0 10px #00ccff);
+}
